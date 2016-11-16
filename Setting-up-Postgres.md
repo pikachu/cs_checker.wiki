@@ -6,7 +6,7 @@
 
 2. Install Postgres
   * Linux `sudo apt-get install posgresql`
-  * Non-Linux `sucks to suck`
+  * Non-Linux `brew install postgres`
 
 3. Create postgres user and database
 
